@@ -1,0 +1,18 @@
+WT VOCAL STUDIO — pacote completo para GitHub Actions
+
+Este ZIP contém o código-fonte e o workflow de compilação na nuvem.
+
+1. Extraia o ZIP.
+2. No repositório GitHub vazio, escolha "enviando um arquivo existente".
+3. Envie CMakeLists.txt, a pasta Source, a pasta .github e este LEIA-ME.txt.
+   A pasta .github pode estar oculta no Explorador; ative Exibir > Mostrar > Itens ocultos.
+4. Faça Commit changes.
+5. Abra Actions > Build WT VOCAL STUDIO VST3 > Run workflow.
+6. Quando terminar com Success, abra a execução e baixe o Artifact.
+7. Extraia o Artifact e copie a pasta "WT VOCAL STUDIO.vst3" para:
+   C:\Program Files\Common Files\VST3
+8. No REAPER, Options > Preferences > Plug-ins > VST > Re-scan.
+
+Se falhar, envie uma captura do log. Não use artefatos de execução Failed.
+
+AUTO é uma configuração inicial fixa; não é IA. O processamento é uma primeira versão de partida e deve ser ouvido e ajustado conforme a gravação.
